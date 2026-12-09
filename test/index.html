@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ti serve leggere Paroliverso? — Il test</title>
+<meta name="description" content="12 situazioni vere, 2 minuti: scopri quanto il tuo Paroliverso lo stai già scegliendo tu, e quanto invece sta scegliendo lui per te.">
+<link rel="canonical" href="https://www.paroliverso.it/test/">
+<meta name="author" content="Alberto Riccardi">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#111111">
+<meta property="og:site_name" content="Paroliverso">
+<meta property="og:locale" content="it_IT">
+<meta property="og:title" content="Ti serve leggere Paroliverso? — Il test">
+<meta property="og:description" content="12 domande, 2 minuti, gratis. Rispondi d'istinto e scopri il tuo profilo.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://www.paroliverso.it/test/">
+<meta property="og:image" content="https://www.paroliverso.it/assets/img/og-cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Ti serve leggere Paroliverso? — Il test">
+<meta name="twitter:description" content="12 domande, 2 minuti, gratis. Rispondi d'istinto e scopri il tuo profilo.">
+<meta name="twitter:image" content="https://www.paroliverso.it/assets/img/og-cover.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Quiz",
+  "name": "Ti serve leggere Paroliverso?",
+  "url": "https://www.paroliverso.it/test/",
+  "inLanguage": "it",
+  "description": "Test gratuito di autovalutazione in 12 domande su emozioni, empatia, linguaggio e comunicazione, basato sui contenuti del libro Paroliverso di Alberto Riccardi.",
+  "about": { "@type": "Book", "name": "Paroliverso", "@id": "https://www.paroliverso.it/#libro" },
+  "author": { "@type": "Person", "name": "Alberto Riccardi", "@id": "https://www.paroliverso.it/#autore" },
+  "educationalAlignment": "Comunicazione, intelligenza emotiva, bias cognitivi",
+  "timeRequired": "PT2M",
+  "isAccessibleForFree": true
+}
+</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23111'/%3E%3Ctext x='50' y='72' font-family='Arial Black,Arial' font-size='60' font-weight='900' text-anchor='middle' fill='%23f5c700'%3EP%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bangers&family=Oswald:wght@400;700&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --blue: #1a3a8f;
+    --yellow: #f5c700;
+    --red: #d42b2b;
+    --black: #111111;
+    --white: #ffffff;
+    --lightgray: #f0f0f0;
+    --violet: #5b2a86;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Barlow', sans-serif; background: var(--black); color: var(--white); min-height: 100vh; }
+  body::before { content: ''; position: fixed; inset: 0; background-image: radial-gradient(rgba(245,199,0,0.1) 2px, transparent 2px); background-size: 26px 26px; pointer-events: none; }
+
+  nav { position: sticky; top: 0; z-index: 50; background: var(--black); border-bottom: 4px solid var(--yellow); }
+  .nav-inner { max-width: 760px; margin: 0 auto; padding: 0.7rem 1.5rem; display: flex; align-items: center; justify-content: space-between; }
+  .nav-logo { font-family: 'Bangers', cursive; font-size: 1.5rem; color: var(--yellow); letter-spacing: 2px; text-decoration: none; }
+  .nav-back { color: var(--white); text-decoration: none; font-family: 'Oswald', sans-serif; font-size: 0.85rem; letter-spacing: 1.5px; text-transform: uppercase; }
+  .nav-back:hover { color: var(--yellow); }
+
+  .stage { position: relative; max-width: 760px; margin: 0 auto; padding: 2.5rem 1.5rem 4rem; }
+
+  .panel { background: var(--white); color: var(--black); border: 5px solid var(--black); box-shadow: 10px 10px 0 var(--yellow); padding: 2.2rem; }
+  .panel-label { display: inline-block; background: var(--yellow); color: var(--black); font-family: 'Bangers', cursive; font-size: 0.95rem; letter-spacing: 2px; padding: 0.25rem 0.9rem; border: 3px solid var(--black); margin-bottom: 1.1rem; }
+  h1 { font-family: 'Bangers', cursive; font-size: clamp(2.6rem, 7vw, 4rem); letter-spacing: 2px; line-height: 1; color: var(--black); margin-bottom: 1rem; }
+  .intro-sub { font-size: 1.08rem; line-height: 1.7; margin-bottom: 1.4rem; }
+  .intro-meta { font-family: 'Oswald', sans-serif; letter-spacing: 2px; font-size: 0.85rem; text-transform: uppercase; color: #555; margin-bottom: 1.8rem; }
+  .intro-faces { display: flex; gap: 0.4rem; align-items: flex-end; margin-bottom: 1.8rem; flex-wrap: wrap; }
+  .intro-faces img { height: 110px; }
+
+  .btn-primary { display: inline-block; background: var(--yellow); color: var(--black); font-family: 'Oswald', sans-serif; font-weight: 700; font-size: 1rem; letter-spacing: 2px; text-transform: uppercase; padding: 1rem 2.5rem; border: 3px solid var(--black); box-shadow: 5px 5px 0 var(--black); cursor: pointer; text-decoration: none; transition: transform 0.15s, box-shadow 0.15s; }
+  .btn-primary:hover:not(:disabled) { transform: translate(-2px,-2px); box-shadow: 8px 8px 0 var(--black); }
+  .btn-primary:disabled { opacity: 0.5; cursor: default; }
+
+  /* progress */
+  .progress-row { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem; font-family: 'Oswald', sans-serif; letter-spacing: 2px; font-size: 0.85rem; color: var(--yellow); text-transform: uppercase; }
+  .progress-track { height: 14px; border: 3px solid var(--yellow); background: var(--black); margin-bottom: 2rem; }
+  .progress-fill { height: 100%; background: var(--yellow); width: 0%; transition: width 0.3s; }
+
+  #screen-quiz .panel { position: relative; }
+  .q-char { float: right; height: 110px; margin: -0.6rem -0.6rem 0.4rem 0.8rem; }
+  @media (max-width: 520px) { .q-char { height: 80px; } }
+  .q-opts { clear: both; }
+  .q-text { font-family: 'Oswald', sans-serif; font-size: clamp(1.25rem, 3vw, 1.55rem); font-weight: 700; line-height: 1.4; margin-bottom: 1.6rem; }
+  .q-opts { display: grid; gap: 0.9rem; }
+  .q-opt { text-align: left; background: var(--lightgray); border: 3px solid var(--black); padding: 1rem 1.2rem; font-family: 'Barlow', sans-serif; font-size: 1.02rem; line-height: 1.5; cursor: pointer; box-shadow: 4px 4px 0 var(--black); transition: transform 0.12s, box-shadow 0.12s, background 0.12s; }
+  .q-opt:hover { transform: translate(-2px,-2px); box-shadow: 6px 6px 0 var(--black); background: var(--white); }
+  .q-opt.picked { background: var(--yellow); }
+
+  /* result */
+  .result-head { text-align: center; }
+  .result-char { height: 220px; margin-bottom: 1rem; filter: drop-shadow(5px 5px 0 rgba(0,0,0,0.2)); }
+  .result-score { font-family: 'Oswald', sans-serif; letter-spacing: 2px; text-transform: uppercase; font-size: 0.9rem; color: #555; margin-bottom: 0.6rem; }
+  .result-title { font-family: 'Bangers', cursive; font-size: clamp(2.2rem, 6vw, 3.2rem); letter-spacing: 2px; line-height: 1.05; margin-bottom: 1rem; }
+  .result-text { font-size: 1.08rem; line-height: 1.7; max-width: 34rem; margin: 0 auto 1.6rem; }
+  .ig-btn { display: inline-block; background: var(--black); color: var(--yellow); font-family: 'Oswald', sans-serif; font-weight: 700; letter-spacing: 2px; text-transform: uppercase; font-size: 0.95rem; padding: 0.9rem 2rem; border: 3px solid var(--black); box-shadow: 5px 5px 0 var(--yellow); text-decoration: none; transition: transform 0.15s; }
+  .ig-btn:hover { transform: translate(-2px,-2px); }
+
+  .profile-box { margin-top: 2.2rem; border-top: 4px solid var(--black); padding-top: 1.8rem; }
+  .profile-box h3 { font-family: 'Bangers', cursive; font-size: 1.7rem; letter-spacing: 1.5px; margin-bottom: 0.6rem; }
+  .profile-box p { font-size: 1rem; line-height: 1.65; margin-bottom: 1.2rem; }
+  .form-grid { display: grid; gap: 1rem; margin-bottom: 1.2rem; }
+  .form-grid input[type=text], .form-grid input[type=email] { font-family: 'Barlow', sans-serif; font-size: 1rem; padding: 0.9rem 1rem; border: 3px solid var(--black); background: var(--lightgray); }
+  .form-grid input:focus { outline: 3px solid var(--yellow); background: var(--white); }
+  .consent { display: flex; gap: 0.6rem; align-items: flex-start; font-size: 0.85rem; color: #444; line-height: 1.5; margin-bottom: 1.4rem; }
+  .consent input { margin-top: 3px; width: 18px; height: 18px; accent-color: var(--black); flex: none; }
+  .form-msg { font-family: 'Oswald', sans-serif; font-size: 0.95rem; letter-spacing: 0.5px; margin-top: 1rem; display: none; padding: 0.8rem 1rem; border: 3px solid var(--black); }
+  .form-msg.ok { display: block; background: #e4f5d8; }
+  .form-msg.err { display: block; background: #fbdddd; }
+  .hp { position: absolute; left: -9999px; top: -9999px; }
+
+  .hidden { display: none !important; }
+  footer { text-align: center; padding: 1.5rem; font-size: 0.8rem; color: #777; position: relative; }
+  footer a { color: inherit; }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-inner">
+    <a href="../" class="nav-logo">PAROLIVERSO</a>
+    <a href="../" class="nav-back">&#8592; Torna al sito</a>
+  </div>
+</nav>
+
+<div class="stage">
+
+  <!-- INTRO -->
+  <div class="panel" id="screen-intro">
+    <span class="panel-label">IL TEST</span>
+    <h1>Ti serve leggere questo libro?</h1>
+    <p class="intro-sub">Dodici situazioni di vita vera: rispondi d'istinto, senza pensarci troppo, scegliendo quello che faresti davvero e non quello che suona meglio. Alla fine scopri il tuo punteggio; se vuoi, ti mando anche il profilo completo via email.</p>
+    <div class="intro-faces">
+      <img src="../assets/img/pose/rex-dubbio.webp" alt="REX che si chiede">
+      <img src="../assets/img/pose/cash-pensa.webp" alt="CASH che soppesa">
+      <img src="../assets/img/pose/doc-pensa.webp" alt="DOC che riflette">
+      <img src="../assets/img/pose/flash-lente.webp" alt="FLASH con la lente">
+    </div>
+    <p class="intro-meta">12 domande &middot; 2 minuti &middot; gratis</p>
+    <button class="btn-primary" id="btnStart">Inizia &#8594;</button>
+  </div>
+
+  <!-- QUIZ -->
+  <div class="hidden" id="screen-quiz">
+    <div class="progress-row"><span id="progLabel">Domanda 1 di 12</span><span id="progPct"></span></div>
+    <div class="progress-track"><div class="progress-fill" id="progFill"></div></div>
+    <div class="panel">
+      <img src="" alt="" class="q-char" id="qChar">
+      <div class="q-text" id="qText"></div>
+      <div class="q-opts" id="qOpts"></div>
+    </div>
+  </div>
+
+  <!-- RESULT -->
+  <div class="panel hidden" id="screen-result">
+    <div class="result-head">
+      <img src="" alt="" class="result-char" id="resChar">
+      <div class="result-score" id="resScore"></div>
+      <div class="result-title" id="resTitle"></div>
+      <p class="result-text" id="resText"></p>
+      <a href="https://www.instagram.com/larealta.nonesiste" target="_blank" rel="noopener" class="ig-btn" id="resIg">Seguimi su &#64;larealta.nonesiste</a>
+      <p style="margin-top:1.1rem;"><a href="https://www.amazon.it/dp/B0HTMB5WD8" target="_blank" rel="noopener" class="btn-primary">Compra il libro &#8594;</a></p>
+    </div>
+
+    <div class="profile-box" id="profileBox">
+      <h3>Vuoi il tuo profilo completo?</h3>
+      <p>Il punteggio dice quanto, il profilo dice dove: per ognuna delle quattro aree del test ti scrivo come te la cavi oggi, quale personaggio del libro c'entra con te e cosa troverai nel capitolo che ti riguarda di più. Lascia nome ed email: ti arriva un messaggio di conferma e, appena clicchi il link, il profilo parte.</p>
+      <form id="profileForm" novalidate>
+        <div class="form-grid">
+          <input type="text" name="nome" id="fNome" placeholder="Il tuo nome" maxlength="80" required>
+          <input type="email" name="email" id="fEmail" placeholder="La tua email" maxlength="120" required>
+          <input type="text" name="sito" id="fSito" class="hp" tabindex="-1" autocomplete="off">
+        </div>
+        <label class="consent">
+          <input type="checkbox" id="fConsenso" required>
+          <span>Ho letto l'<a href="../privacy.html" target="_blank">informativa privacy</a> e acconsento al trattamento dei miei dati per ricevere il profilo del test via email.</span>
+        </label>
+        <button type="submit" class="btn-primary" id="btnSend">Mandami il profilo &#8594;</button>
+        <div class="form-msg" id="formMsg"></div>
+      </form>
+    </div>
+  </div>
+
+</div>
+
+<footer>&copy; <span id="anno"></span> Alberto Riccardi &mdash; QTOOLS Srl &middot; <a href="../privacy.html">Privacy</a></footer>
+
+<script>
+// ===== DOMANDE (v2.3) =====
+// area: 1..4 — opts: [testo, punti]; fixedLast: true = l'ultima opzione resta ultima
+const QUESTIONS = [
+  { area: 1, q: "A un colloquio importante ti chiedono: “Mi racconti il suo peggior fallimento.”", opts: [
+    ["Ne racconto uno vero, con onestà e autocritica: la trasparenza paga sempre", 1],
+    ["Ne tengo pronto uno “di facciata”, un difetto che in fondo è un pregio: al colloquio si gioca così", 0],
+    ["Racconto la mia esperienza dicendo che quello che è successo mi ha insegnato più di molti successi", 2]
+  ]},
+  { area: 1, q: "Mandi un messaggio importante. Passano le ore e la risposta non arriva.", opts: [
+    ["Rileggo quello che ho scritto: se non risponde, forse l’ho scritto male", 0],
+    ["Gli riscrivo con una scusa: meglio togliersi il dubbio che rimuginare", 1],
+    ["Non faccio niente: finché non risponde, l’unica cosa certa è che non ha ancora risposto", 2]
+  ]},
+  { area: 1, q: "Le emozioni nascono da:", fixedLast: true, opts: [
+    ["Ciò che accade", 0],
+    ["Ciò che significa per noi quello che accade", 1],
+    ["Nessuna delle due", 2]
+  ]},
+  { area: 2, q: "Una persona a cui vuoi bene ti racconta, in lacrime, un problema serio.", opts: [
+    ["Le racconto di quando è capitato a me: così sa che non è sola", 0],
+    ["Mi commuovo con lei: condividere il dolore unisce più di mille parole", 1],
+    ["Ascolto fino in fondo, senza aggiungere quasi nulla, poi dico: “mi dispiace, io ci sono”", 2]
+  ]},
+  { area: 2, q: "Arrivi in ufficio e vedi una persona con la faccia scura.", opts: [
+    ["Non dico niente: se vorrà parlarne verrà lei da me, rispetto i suoi spazi", 0],
+    ["Vado dritto al punto: “cosa è successo? Dai, sfogati, vedrai che ti passa”", 1],
+    ["Le dico: “è successo qualcosa, vero? Se vuoi dopo ne parliamo”", 2]
+  ]},
+  { area: 2, q: "Nelle giornate storte, cosa fai con quello che provi:", opts: [
+    ["Lo sento e basta: le emozioni si vivono, non si analizzano", 0],
+    ["Mi sfogo con qualcuno: buttare fuori tutto mi svuota", 1],
+    ["Cerco di capire che emozione sto provando", 2]
+  ]},
+  { area: 3, q: "Devi chiedere a un collaboratore (o a un figlio) di essere “più ordinato”, “più professionale”, “più presente”.", opts: [
+    ["Uso la parola giusta e la dico con fermezza: “più ordinato” lo capiscono tutti", 0],
+    ["Glielo dico e poi verifico: “è chiaro?” Se risponde di sì, siamo a posto", 1],
+    ["Spiego cosa voglio che succeda e poi verifico: “è chiaro?”", 2]
+  ]},
+  { area: 3, q: "Luca è silenzioso, riservato, ama la pesca e gli scacchi. È più probabile che sia un bibliotecario o un imprenditore?", opts: [
+    ["Bibliotecario", 0],
+    ["Impossibile dirlo: non si giudica una persona da due hobby", 1],
+    ["Imprenditore", 2]
+  ]},
+  { area: 3, q: "Sei convinto di una cosa da anni e ti capita sotto gli occhi un articolo serio che la smentisce.", opts: [
+    ["Prima di tutto controllo chi l’ha scritto: se la fonte non mi convince, non perdo tempo", 0],
+    ["Lo leggo e lo confronto con gli articoli che conosco io", 1],
+    ["Lo leggo chiedendomi: cosa dovrebbe essere vero perché ad avere torto sia io?", 2]
+  ]},
+  { area: 4, q: "Un amico ti racconta un problema, parla, parla… e non ti fa nessuna domanda.", opts: [
+    ["Gli propongo subito una soluzione concreta: è venuto da me per quello", 0],
+    ["Lo lascio finire, poi gli dico comunque come la vedo: tacere sarebbe disinteresse", 1],
+    ["Resto in silenzio, e se mi guarda chiedo: “vuoi un parere o preferisci che ti ascolti?”", 2]
+  ]},
+  { area: 4, q: "Devi convincere una persona preoccupata e agitata, e i tuoi argomenti sono eccellenti.", opts: [
+    ["Parto dai fatti e dai numeri: davanti all’evidenza le persone ragionano", 0],
+    ["Prima la tranquillizzo: “stai sereno, vedrai che andrà tutto bene”, poi espongo le mie ragioni", 1],
+    ["Prima le riconosco che ha motivo di essere preoccupata; il vantaggio per lei subito dopo; i numeri per ultimi", 2]
+  ]},
+  { area: 4, q: "Tua figlia torna con un 6 in matematica dopo una settimana di studio: “Sono negata, non ci capirò mai niente.”", opts: [
+    ["Sdrammatizzo: “un sei è comunque sufficiente, ti preoccupi per niente”", 0],
+    ["Passo al concreto: “ti organizzo delle ripetizioni, vedrai che recuperi”", 1],
+    ["Le dico: “hai studiato una settimana su una materia che ti costa fatica e non hai mollato: questo conta più del voto”", 2]
+  ]}
+];
+
+const TIERS = [
+  { min: 0, max: 9, char: "../assets/img/pose/rex-ruggito.webp", alt: "REX",
+    title: "Il libro ti serve, eccome.",
+    text: "Per ora il Paroliverso lo abiti senza saperlo: le parole scelgono loro per te, e tu vivi le realtà che aprono. La buona notizia è che da qui si può solo salire, e il libro è stato scritto esattamente per questo." },
+  { min: 10, max: 17, char: "../assets/img/pose/cash-grafico.webp", alt: "CASH",
+    title: "Buona base, ma puoi perfezionarti.",
+    text: "Alcune porte le apri già nel modo giusto, altre le stai ancora forzando. Sei nel punto migliore per leggere il libro: abbastanza strada fatta per riconoscerti, abbastanza margine per stupirti a ogni capitolo." },
+  { min: 18, max: 24, char: "../assets/img/pose/cash-esulta.webp", alt: "CASH",
+    title: "Sei già bravo. Anzi: brava squadra.",
+    text: "Il tuo Paroliverso lo stai già scegliendo tu, e il libro per te sarà più uno specchio che una scoperta: dà il nome alle cose che già fai e le rende allenabili. Continua la conversazione su Instagram!" }
+];
+
+// ===== STATO =====
+let current = 0;
+const picks = []; // punti per domanda, in ordine
+
+const $ = id => document.getElementById(id);
+
+function shuffle(a) {
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+function showQuestion() {
+  const q = QUESTIONS[current];
+  $('progLabel').textContent = 'Domanda ' + (current + 1) + ' di ' + QUESTIONS.length;
+  const pct = Math.round(current / QUESTIONS.length * 100);
+  $('progPct').textContent = pct + '%';
+  $('progFill').style.width = pct + '%';
+  const AREA_POSE = {1:['doc-pensa','DOC'],2:['rex-dubbio','REX'],3:['flash-lente','FLASH'],4:['cash-pensa','CASH']};
+  $('qChar').src = '../assets/img/pose/' + AREA_POSE[q.area][0] + '.webp';
+  $('qChar').alt = AREA_POSE[q.area][1];
+  $('qText').textContent = q.q;
+  const box = $('qOpts');
+  box.innerHTML = '';
+  let opts = q.opts.slice();
+  if (q.fixedLast) {
+    const last = opts.pop();
+    opts = shuffle(opts); opts.push(last);
+  } else {
+    opts = shuffle(opts);
+  }
+  opts.forEach(o => {
+    const b = document.createElement('button');
+    b.type = 'button';
+    b.className = 'q-opt';
+    b.textContent = o[0];
+    b.addEventListener('click', () => {
+      b.classList.add('picked');
+      setTimeout(() => {
+        picks[current] = o[1];
+        current++;
+        if (current < QUESTIONS.length) showQuestion();
+        else showResult();
+      }, 220);
+    });
+    box.appendChild(b);
+  });
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function areaScores() {
+  const a = [0, 0, 0, 0];
+  QUESTIONS.forEach((q, i) => { a[q.area - 1] += (picks[i] || 0); });
+  return a;
+}
+
+function showResult() {
+  const total = picks.reduce((s, p) => s + p, 0);
+  const tier = TIERS.find(t => total >= t.min && total <= t.max);
+  $('screen-quiz').classList.add('hidden');
+  $('screen-result').classList.remove('hidden');
+  $('resChar').src = tier.char;
+  $('resChar').alt = tier.alt;
+  $('resScore').textContent = 'Il tuo punteggio: ' + total + ' su 24';
+  $('resTitle').textContent = tier.title;
+  $('resText').textContent = tier.text;
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+$('btnStart').addEventListener('click', () => {
+  $('screen-intro').classList.add('hidden');
+  $('screen-quiz').classList.remove('hidden');
+  showQuestion();
+});
+
+// ===== INVIO PROFILO (via Brevo) =====
+/* BREVO_FORM_URL: l'indirizzo "action" del modulo creato in Brevo
+   (Contatti → Moduli → il tuo modulo → Condividi → codice HTML,
+   cerca action="https://....sibforms.com/serve/...." ).
+   Finché resta vuoto la pagina funziona in modalità prova
+   (mostra la conferma ma non invia nulla). */
+const BREVO_FORM_URL = "https://91ac74e6.sibforms.com/serve/MUIFAHgNAi4kmsODCOsewy0IRN-Pw7_KccelJ14mMlIr1MqOEYriIo7021B74oLeFSuYr8tjA7wnu9pHKUuIDMBSQ6yAUiroNXMIHQuVIK8JbIjiZe9L-1PrFGiE7PxN-oJdFKFkqgOb7kmh1nbNc-NvzceXCPQlnffphX8xaMxngbKS3b7xyEX5f-WDPo6zxoqM3VLoB9gZYkHqqA==";
+
+$('profileForm').addEventListener('submit', async (e) => {
+  e.preventDefault();
+  const msg = $('formMsg');
+  msg.className = 'form-msg';
+  const nome = $('fNome').value.trim();
+  const email = $('fEmail').value.trim();
+  if (!nome || !/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(email)) {
+    msg.textContent = 'Controlla nome ed email: qualcosa non torna.';
+    msg.classList.add('err');
+    return;
+  }
+  if (!$('fConsenso').checked) {
+    msg.textContent = 'Per inviarti il profilo serve il consenso al trattamento dei dati.';
+    msg.classList.add('err');
+    return;
+  }
+  if ($('fSito').value) return; // honeypot: i bot lo compilano
+  const btn = $('btnSend');
+  btn.disabled = true; btn.textContent = 'Invio in corso…';
+  const totale = picks.reduce((s, p) => s + p, 0);
+  const aree = areaScores();
+  const tier = TIERS.find(t => totale >= t.min && totale <= t.max);
+  const data = new FormData();
+  data.append('NOME', nome);
+  data.append('EMAIL', email);
+  data.append('PUNTEGGIO', String(totale));
+  data.append('FASCIA', tier ? tier.title : '');
+  data.append('AREA_1', String(aree[0]));
+  data.append('AREA_2', String(aree[1]));
+  data.append('AREA_3', String(aree[2]));
+  data.append('AREA_4', String(aree[3]));
+  data.append('email_address_check', '');
+  data.append('locale', 'it');
+  data.append('html_type', 'simple');
+  try {
+    if (BREVO_FORM_URL) {
+      await fetch(BREVO_FORM_URL, { method: 'POST', mode: 'no-cors', body: data });
+    } else {
+      console.info('[modalità prova] dati che verrebbero inviati a Brevo:', Object.fromEntries(data));
+    }
+    msg.textContent = 'Fatto! Controlla la tua casella (anche lo spam): trovi un link per confermare l’indirizzo, e subito dopo ti arriva il profilo.';
+    msg.classList.add('ok');
+    $('profileForm').querySelectorAll('input,button').forEach(el => el.disabled = true);
+  } catch (err) {
+    msg.textContent = 'Qualcosa è andato storto, riprova tra un minuto.';
+    msg.classList.add('err');
+    btn.disabled = false; btn.textContent = 'Mandami il profilo →';
+  }
+});
+
+document.getElementById('anno').textContent = new Date().getFullYear();
+</script>
+</body>
+</html>

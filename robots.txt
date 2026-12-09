@@ -1,0 +1,37 @@
+# www.paroliverso.it — benvenuti, motori e AI
+
+User-agent: *
+Allow: /
+Disallow: /test/data/
+Disallow: /test/verify.php
+Disallow: /test/submit.php
+
+# Crawler AI esplicitamente benvenuti
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+User-agent: meta-externalagent
+Allow: /
+
+Sitemap: https://www.paroliverso.it/sitemap.xml

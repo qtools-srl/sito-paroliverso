@@ -1,0 +1,58 @@
+<!DOCTYPE html><html lang="it"><head><meta charset="UTF-8"><title>Il tuo profilo Paroliverso</title></head>
+<body style="margin:0;padding:0;background:#f0f0f0;font-family:Arial,Helvetica,sans-serif;color:#111111;">
+<div style="max-width:620px;margin:0 auto;padding:24px 16px;">
+  <div style="background:#111111;border-bottom:5px solid #f5c700;padding:18px 24px;">
+    <span style="font-size:24px;font-weight:900;letter-spacing:2px;color:#f5c700;">PAROLIVERSO</span>
+  </div>
+  <div style="background:#ffffff;border:3px solid #111111;border-top:none;padding:28px 24px;">
+    <h1 style="font-size:22px;margin:0 0 6px;color:#111111;">Il tuo profilo, {{ contact.NOME }}</h1>
+    <p style="font-size:15px;line-height:1.7;margin:0 0 4px;">Punteggio totale: <strong>{{ contact.PUNTEGGIO }} su 24</strong></p>
+    <p style="font-size:17px;font-weight:bold;margin:0 0 14px;color:#111111;">{% if contact.PUNTEGGIO <= 9 %}Il libro ti serve, eccome.{% elif contact.PUNTEGGIO <= 17 %}Buona base, ma puoi perfezionarti.{% else %}Sei gi&agrave; bravo/a!{% endif %}</p>
+    <p style="font-size:15px;line-height:1.7;margin:0 0 24px;">{% if contact.PUNTEGGIO <= 9 %}Il tuo punteggio dice che il Paroliverso, per ora, lo abiti senza saperlo: le parole scelgono loro per te, e tu vivi le realt&agrave; che aprono. Non &egrave; una colpa, &egrave; l&rsquo;impostazione di fabbrica di tutti noi; la buona notizia &egrave; che da qui si pu&ograve; solo salire, e il libro &egrave; stato scritto esattamente per questo.{% elif contact.PUNTEGGIO <= 17 %}Alcune porte le apri gi&agrave; nel modo giusto, altre le stai ancora forzando. Sei nel punto migliore per leggere il libro: abbastanza strada fatta per riconoscerti nelle sue pagine, abbastanza margine per stupirti a ogni capitolo.{% else %}Complimenti: il tuo Paroliverso lo stai gi&agrave; scegliendo tu. Il libro per te sar&agrave; meno una scoperta e pi&ugrave; uno specchio, di quelli buoni: d&agrave; il nome alle cose che gi&agrave; fai d&rsquo;istinto e le rende allenabili, e insegnabili a chi ti sta intorno.{% endif %}</p>
+
+    <!-- AREA 1 -->
+    <div style="border:3px solid #111111;margin:0 0 18px;">
+      <div style="background:#111111;color:#ffffff;padding:10px 16px;">
+        <span style="font-size:15px;font-weight:bold;">1 &middot; La realt&agrave; che ti racconti</span><br>
+        <span style="font-size:12px;color:#f5c700;">Capitolo 1 &mdash; La realt&agrave; non esiste &middot; {{ contact.AREA_1 }} su 6 &middot; {% if contact.AREA_1 <= 2 %}Da qui si parte{% elif contact.AREA_1 <= 4 %}Buona strada{% else %}Punto di forza{% endif %}</span>
+      </div>
+      <p style="font-size:14px;line-height:1.7;margin:0;padding:14px 16px;">{% if contact.AREA_1 <= 2 %}Per ora la tua realt&agrave; si scrive da sola: l&rsquo;evento arriva e la chimica parte, con RUSH e SPIKE che si prendono la scena prima che tu abbia scelto come leggere quello che &egrave; successo. Il messaggio senza risposta diventa un giudizio, la giornata piena diventa una minaccia. Nel capitolo 1 scoprirai che non &egrave; ci&ograve; che accade a generare l&rsquo;emozione, ma l&rsquo;incontro tra il significato che gli dai e la chimica che si attiva; e con il Kit Varia Umore imparerai a cambiare il tuo stato in meno di trenta secondi.{% elif contact.AREA_1 <= 4 %}A volte il nome delle cose lo scegli tu, a volte lo lascia scegliere alla giornata: quando sei in equilibrio funzioni bene, quando RUSH sale torna il vecchio copione. Nel capitolo 1 troverai la differenza tra l&rsquo;evento reale e l&rsquo;evento percepito, capirai perch&eacute; la stessa frase in giorni diversi produce due realt&agrave; diverse, e conoscerai GOAL, JOY e CHILL: i personaggi da chiamare in campo quando serve rimettere le cose in proporzione.{% else %}Hai gi&agrave; capito la cosa pi&ugrave; importante: tra quello che succede e quello che provi c&rsquo;&egrave; sempre un passaggio, ed &egrave; l&igrave; che si gioca la partita. Il capitolo 1 ti dar&agrave; i nomi e i meccanismi di quello che gi&agrave; fai d&rsquo;istinto, dalla formula delle emozioni alla chimica che la muove, e qualche strumento in pi&ugrave; per le giornate in cui l&rsquo;equilibrio scappa anche ai migliori.{% endif %}</p>
+    </div>
+
+    <!-- AREA 2 -->
+    <div style="border:3px solid #111111;margin:0 0 18px;">
+      <div style="background:#111111;color:#ffffff;padding:10px 16px;">
+        <span style="font-size:15px;font-weight:bold;">2 &middot; Sentire senza affondare</span><br>
+        <span style="font-size:12px;color:#f5c700;">Capitolo 2 &mdash; La sequenza vale pi&ugrave; del contenuto? &middot; {{ contact.AREA_2 }} su 6 &middot; {% if contact.AREA_2 <= 2 %}Da qui si parte{% elif contact.AREA_2 <= 4 %}Buona strada{% else %}Punto di forza{% endif %}</span>
+      </div>
+      <p style="font-size:14px;line-height:1.7;margin:0;padding:14px 16px;">{% if contact.AREA_2 <= 2 %}Quando l&rsquo;emozione dell&rsquo;altro arriva, o ti travolge o la eviti: due modi opposti di non esserci. Succede perch&eacute; simpatia ed empatia si assomigliano ma servono a cose diverse, una connette e l&rsquo;altra capisce, e confonderle &egrave; il modo pi&ugrave; rapido per farsi trascinare a fondo insieme a chi sta annegando. Nel capitolo 2 impari a restare accanto a chi sta male senza affondare con lui, che &egrave; l&rsquo;unico modo per essergli davvero utile.{% elif contact.AREA_2 <= 4 %}L&rsquo;emozione dell&rsquo;altro la cogli, eccome: quello che a volte manca &egrave; il gradino dopo, cio&egrave; sapere cosa fartene. &Egrave; la differenza tra empatia e intelligenza emotiva, e la seconda, a differenza di quanto si crede, si allena. Nel capitolo 2 trovi le parole che fanno sentire una persona vista senza doverle risolvere la vita, e FEEL, l&rsquo;ossitocina, ti spiega in prima persona perch&eacute; funzionano.{% else %}Sai entrare in quello che sente l&rsquo;altro e restare in piedi: &egrave; l&rsquo;empatia matura, quella che il capitolo 2 chiama la distanza giusta. L&igrave; troverai anche la granularit&agrave; emotiva, l&rsquo;idea che pi&ugrave; parole hai per nominare ci&ograve; che provi, pi&ugrave; preciso diventa ci&ograve; che puoi farne: sentire lo fa il corpo, capire lo fa il vocabolario.{% endif %}</p>
+    </div>
+
+    <!-- AREA 3 -->
+    <div style="border:3px solid #111111;margin:0 0 18px;">
+      <div style="background:#111111;color:#ffffff;padding:10px 16px;">
+        <span style="font-size:15px;font-weight:bold;">3 &middot; Il peso delle parole</span><br>
+        <span style="font-size:12px;color:#f5c700;">Capitolo 3 &mdash; L&rsquo;intelligenza linguistica &middot; {{ contact.AREA_3 }} su 6 &middot; {% if contact.AREA_3 <= 2 %}Da qui si parte{% elif contact.AREA_3 <= 4 %}Buona strada{% else %}Punto di forza{% endif %}</span>
+      </div>
+      <p style="font-size:14px;line-height:1.7;margin:0;padding:14px 16px;">{% if contact.AREA_3 <= 2 %}Ti fidi delle parole, e loro ne approfittano: &ldquo;professionale&rdquo;, &ldquo;ordinato&rdquo;, &ldquo;presente&rdquo; sembrano chiarissime e invece sono scatole che ognuno riempie a modo suo, e intanto SKIP prende scorciatoie e BLIND ti mostra solo ci&ograve; che conferma le tue idee. Il capitolo 3 ti insegna a spacchettare le etichette in comportamenti concreti e a riconoscere lo specchietto di BLIND prima di caderci dentro.{% elif contact.AREA_3 <= 4 %}Qualche trappola la vedi gi&agrave;: sai che le parole astratte tradiscono e che la prima impressione inganna. Ma SKIP e BLIND lavorano sotto la soglia dell&rsquo;attenzione, e conoscerli di nome non basta a fermarli, come BLIND stesso confessa nel libro. Nel capitolo 3 trovi le tre mosse del de-biasing e il metodo per diluire la densit&agrave; semantica: cosa deve succedere, entro quando, e come lo chiamiamo.{% else %}Tratti le parole per quello che sono: selettive, mai neutre. Probabilmente hai gi&agrave; l&rsquo;abitudine di tradurre le etichette in comportamenti e di cercare ci&ograve; che ti d&agrave; torto, che &egrave; la mossa pi&ugrave; rara di tutte. Il capitolo 3 ti dar&agrave; il vocabolario completo, dalle euristiche alla consonanza cognitiva, con SKIP e BLIND che raccontano i loro trucchi in prima persona.{% endif %}</p>
+    </div>
+
+    <!-- AREA 4 -->
+    <div style="border:3px solid #111111;margin:0 0 24px;">
+      <div style="background:#111111;color:#ffffff;padding:10px 16px;">
+        <span style="font-size:15px;font-weight:bold;">4 &middot; La danza a due</span><br>
+        <span style="font-size:12px;color:#f5c700;">Capitolo 4 &mdash; L&rsquo;interazione &middot; {{ contact.AREA_4 }} su 6 &middot; {% if contact.AREA_4 <= 2 %}Da qui si parte{% elif contact.AREA_4 <= 4 %}Buona strada{% else %}Punto di forza{% endif %}</span>
+      </div>
+      <p style="font-size:14px;line-height:1.7;margin:0;padding:14px 16px;">{% if contact.AREA_4 <= 2 %}Quando parli, parti dai contenuti: dati, soluzioni, consigli. Sono ottimi argomenti consegnati nell&rsquo;ordine sbagliato, perch&eacute; prima della logica ci sono due porte: quella di REX, che chiede sicurezza, e quella di CASH, che chiede un vantaggio. Finch&eacute; restano chiuse, anche il ragionamento migliore resta fuori. Il capitolo 4 ti d&agrave; la sequenza completa, dal silenzio al reframing: il messaggio &egrave; lo stesso, ma finalmente arriva.{% elif contact.AREA_4 <= 4 %}Molte porte le apri gi&agrave;: ascolti, aspetti, qualche volta riconosci l&rsquo;emozione prima di argomentare. Ti manca la mappa completa, quella che dice quale porta aprire per prima e con quali strumenti. Nel capitolo 4 trovi il CHILL mood, le leve che mettono in moto CASH e la regola del 3: l&rsquo;ordine con cui il cervello lascia entrare le parole.{% else %}La sequenza la conosci: prima l&rsquo;istinto, poi l&rsquo;emozione, poi la ragione. Sai stare in silenzio, e sai che una cornice pu&ograve; cambiare il significato degli stessi identici fatti. Nel capitolo 4 troverai il nome di ogni cosa che gi&agrave; fai, dal truismo al linguaggio del comandante, e il reframing portato al livello di uno strumento di precisione.{% endif %}</p>
+    </div>
+
+    <p style="font-size:15px;line-height:1.7;margin:0 0 20px;">Ogni area del test corrisponde a un capitolo di <strong>Paroliverso</strong>: il profilo ti dice da quale capitolo il libro comincer&agrave; a lavorare per te.</p>
+    <p style="text-align:center;margin:0 0 12px;"><a href="https://www.paroliverso.it" style="display:inline-block;background:#f5c700;color:#111111;font-weight:bold;font-size:15px;letter-spacing:1px;text-transform:uppercase;padding:14px 32px;text-decoration:none;border:3px solid #111111;">Scopri il libro &rarr;</a></p>
+    <p style="text-align:center;margin:0;"><a href="https://www.instagram.com/larealta.nonesiste" style="color:#111111;font-size:13px;">Seguimi su Instagram &middot; @larealta.nonesiste</a></p>
+  </div>
+  <div style="text-align:center;padding:18px 8px;font-size:12px;color:#777777;line-height:1.6;">
+    Ricevi questa email perch&eacute; hai richiesto il profilo del test su https://www.paroliverso.it<br>
+    &copy; Alberto Riccardi &mdash; QTOOLS Srl &middot; <a href="https://www.paroliverso.it/privacy.html" style="color:#777777;">Privacy</a> &middot; <a href="{{ unsubscribe }}" style="color:#777777;">Annulla iscrizione</a>
+  </div>
+</div>
+</body></html>

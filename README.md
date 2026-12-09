@@ -26,11 +26,16 @@ test/email-profilo.html     modello dell'email con il profilo del test
 
 ## Hosting e pubblicazione
 
-Spazio web **Register.it, solo statico: non esegue PHP**. Si pubblica via FTP
-con Cyberduck; host e utente stanno nel pannello Register, non qui.
+Il dominio paroliverso.it è registrato su Register.it.
 
-Certificato HTTPS Let's Encrypt gratuito, da **rinnovare ogni ~90 giorni**
-dal pannello Register.
+Fino a dicembre 2026 il sito stava sullo spazio web statico di Register e si
+pubblicava via FTP, con il certificato HTTPS da rinnovare a mano ogni tre mesi.
+Da dicembre 2026 è servito da **GitHub Pages** a partire da questo repository:
+pubblicare significa fare push sul branch `main`, e il certificato HTTPS è
+gestito da GitHub.
+
+Le credenziali di accesso non stanno qui: vivono nel portachiavi del Mac e nel
+pannello Register.
 
 ## Il test e l'email del profilo
 
